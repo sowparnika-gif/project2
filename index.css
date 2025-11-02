@@ -1,0 +1,337 @@
+section.scroll{
+    overflow: hidden;
+}
+
+.Two {
+    background-image: url(nature.webp);
+    /* height: 600px;   */
+    background-size: cover;
+    position: relative;
+    padding: 70px 0;
+}
+
+.left {
+    background-color: white;
+    width: 52%;
+    height: 30px;
+    position: absolute;
+    left: -40px;
+    bottom: 0;
+    transform: skew(40deg);
+    z-index: 10;
+}
+
+.right {
+    background-color: white;
+    width: 52%;
+    height: 30px;
+    position: absolute;
+    right: -40px;
+    bottom: 0;
+    transform: skew(-40deg);
+    z-index: 10;
+}
+
+.box1 h1 {
+    color: white;
+    text-align: center;
+    font-size: 60px;
+    padding-top: 45px;
+}
+
+.box1 p {
+    text-align: center;
+    font-size: 15px;
+    color: white;
+}
+
+.but {
+    text-align: center;
+}
+
+.btn1 {
+    background-color: orange;
+    padding: 5px;
+    color: white;
+    border: none;
+}
+
+.Three {
+    background-color: white;
+    /* height: 300px; */
+    padding-top: 20px;
+}
+
+.box2 {
+    text-align: center;
+    padding-top: 20px;
+}
+
+
+.Four {
+    background-color: white;
+    padding: 50px 0;
+}
+
+.btn2 {
+    border: none;
+    color: rgb(4, 4, 240);
+    padding-left: 0;
+}
+
+.Five {
+    background-color: rgb(240, 235, 235);
+}
+
+.btn3 {
+    color: rgb(4, 4, 240);
+    border: none;
+    padding-left: 70px;
+    background-color: none;
+}
+
+.para2 {
+    padding-left: 70px;
+}
+
+.Five h3 {
+    text-align: center;
+}
+
+.Five {
+    padding-top: 50PX;
+}
+
+.six {
+    background-color: azure;
+    /* height: 300px; */
+    padding: 50px 0;
+}
+
+.six h3 {
+    text-align: center;
+}
+
+.para3 {
+    text-align: center;
+    padding-top: 5px;
+}
+
+.head1 {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.head2 {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.head3 {
+    text-align: center;
+    padding-top: 10px;
+    /* margin: auto; */
+}
+
+.seven {
+    background-color: rgb(55, 91, 115);
+    /* height: 500px; */
+    padding-bottom: 50px;
+}
+
+.head4 {
+    color: white;
+}
+
+.box7 {
+    text-align: center;
+    /* min-height: 500px; */
+    padding: 50px 0;
+    color: rgba(255, 255, 255, 0.788);
+
+}
+
+.btn5 {
+    border: 1px solid white;
+    background-color: rgb(55, 91, 115);
+    color: white;
+}
+
+.eight {
+    background-color: white;
+}
+
+.box8 {
+    min-height: 300px;
+    text-align: center;
+    align-items: center;
+    /* flex-direction: column; */
+    justify-content: center;
+    color: black;
+    /* display: flex */
+    padding-top: 80px;
+}
+
+.head6 {
+    color: rgb(83, 83, 83);
+}
+
+.btn6 {
+    border: 1px solid white;
+    background-color: orangered;
+    color: white;
+    border-radius: 3px;
+    padding: 4px 4px;
+}
+
+.btn7 {
+    border: 1px solid rgba(128, 128, 128, 0.536);
+    color: grey;
+    padding: 4px 51px;
+}
+
+.line {
+    width: 75%;
+    height: .1px;
+    background-color: rgba(128, 128, 128, 0.519);
+    margin: auto;
+}
+
+.box9 {
+    padding-top: 100px;
+}
+
+.head7 {
+    font-size: 10px;
+}
+
+.nine {
+    background-color: black;
+}
+
+.box10 {
+    min-height: 300px;
+}
+
+.box10 h3 {
+    text-align: center;
+    color: white;
+    margin-right: 40px;
+}
+
+.btn8 {
+    border: 1px solid rgba(255, 255, 255, 0.176);
+    padding: 6px 51px;
+    background-color: black;
+    padding-left: 0px;
+}
+
+.newline {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(240, 248, 255, 0.772);
+    /* margin: auto; */
+}
+
+.nine {
+    text-align: center;
+}
+
+.span1 {
+    color: white;
+}
+
+.para4 {
+    color: white;
+}
+
+.para5 {
+    color: white;
+    font-size: small;
+}
+
+.para6 {
+    color: white;
+    font-size: 12px;
+}
+
+.para7 {
+    color: white;
+    font-size: 12px;
+}
+
+.box5 {
+    text-align: center;
+}
+
+.box5 a {
+    text-decoration: none;
+}
+
+.leaf {
+    margin-left: 48%;
+    height: 200px;
+    margin-top: -100px;
+}
+
+.box4 a {
+    text-decoration: none;
+}
+
+.box3 a {
+    text-decoration: none;
+}
+
+.one {
+    background-color: orange;
+}
+.box6{
+    text-align: center;
+}
+.imgs{
+    width: 87%;
+}@media(max-width:992px){
+    .imgs{
+        width: 100%;
+    }
+}
+
+@media (max-width :768px) {
+
+    .left,
+    .right {
+        display: none;
+    }
+
+    .box3 {
+        padding-top: 30px;
+    }
+
+    .box3-img {
+        text-align: center;
+    }
+
+    .Five h3 {
+        text-align: left;
+    }
+
+    .para2 {
+        padding-left: 5px;
+    }
+
+    .leaf {
+        margin-left: 44%;
+        height: 100px;
+        margin-top: -50px;
+    }
+    .seven{
+        padding-bottom: 20px;
+    }
+    .box9{
+        padding-top: 50px;
+    }
+    .imgs{
+    width: 100%;
+}
+
+}
